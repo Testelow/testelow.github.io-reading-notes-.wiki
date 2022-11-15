@@ -1,4 +1,4 @@
- **Mastering Markdown**
+**Mastering Markdown**
 * Practicing the functions within my notes helps me to commit them to my muscle memory. 
 * _It's very important to ensure the proper spacing for the functions to work_
 * ***Styling text is very important when creating webpages and adding design functionality.***
